@@ -3819,6 +3819,16 @@
             "paragraphSpacing": "{paragraph.p5}"
           },
           "type": "typography"
+        },
+        "bold": {
+          "value": {
+            "fontFamily": "{fontFamily.default}",
+            "fontWeight": "Semibold",
+            "fontSize": "{body.b19}",
+            "lineHeight": "{lineHight.l-default}",
+            "paragraphSpacing": "{paragraph.p5}"
+          },
+          "type": "typography"
         }
       }
     }
