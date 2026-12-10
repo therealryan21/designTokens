@@ -3809,7 +3809,9 @@
             "paragraphSpacing": "{paragraph.p5}"
           },
           "type": "typography"
-        },
+        }
+      },
+      "b19": {
         "regular": {
           "value": {
             "fontFamily": "{fontFamily.default}",
