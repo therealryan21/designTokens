@@ -1202,18 +1202,23 @@
         "value": "170%",
         "type": "lineHeights",
         "description": "仅用于设计内部使用，开发用spacing设置行间距"
+      },
+      "l-paragraph-200": {
+        "value": "200%",
+        "type": "lineHeights",
+        "description": "仅用于设计内部使用，开发用spacing设置行间距"
       }
     },
     "body": {
-      "b0": {
-        "value": "10",
-        "type": "fontSizes",
-        "description": "用于内容文本，非标题"
-      },
       "b00": {
         "value": "9",
         "type": "fontSizes",
         "description": "用于小标签"
+      },
+      "b0": {
+        "value": "10",
+        "type": "fontSizes",
+        "description": "用于内容文本，非标题"
       },
       "b1": {
         "value": "11",
@@ -1244,6 +1249,11 @@
         "value": "16",
         "type": "fontSizes",
         "description": "用于内容文本，非标题"
+      },
+      "b19": {
+        "value": "19",
+        "type": "fontSizes",
+        "description": "用于内容文本，非标题，主要用在模考"
       },
       "b7": {
         "value": "20",
@@ -1328,6 +1338,10 @@
       },
       "p13": {
         "value": "13",
+        "type": "paragraphSpacing"
+      },
+      "p5": {
+        "value": "19",
         "type": "paragraphSpacing"
       }
     },
@@ -3297,6 +3311,16 @@
           },
           "type": "typography",
           "description": "用于大间距段落"
+        },
+        "relaxed": {
+          "value": {
+            "fontFamily": "{fontFamily.default}",
+            "fontWeight": "Regular",
+            "fontSize": "{body.b4}",
+            "lineHeight": "{lineHight.l-paragraph-200}",
+            "paragraphSpacing": "{paragraph.p1}"
+          },
+          "type": "typography"
         }
       },
       "b2p": {
@@ -3369,6 +3393,16 @@
           },
           "type": "typography",
           "description": "用于大间距段落"
+        },
+        "relaxed": {
+          "value": {
+            "fontFamily": "{fontFamily.default}",
+            "fontWeight": "Regular",
+            "fontSize": "{body.b6}",
+            "lineHeight": "{lineHight.l-paragraph-200}",
+            "paragraphSpacing": "{paragraph.p2}"
+          },
+          "type": "typography"
         }
       },
       "b6": {
@@ -3763,6 +3797,28 @@
           },
           "type": "typography",
           "description": "用于单行文本"
+        }
+      },
+      "b19p": {
+        "relaxed": {
+          "value": {
+            "fontFamily": "{fontFamily.default}",
+            "fontWeight": "Regular",
+            "fontSize": "{body.b19}",
+            "lineHeight": "{lineHight.l-paragraph-200}",
+            "paragraphSpacing": "{paragraph.p5}"
+          },
+          "type": "typography"
+        },
+        "regular": {
+          "value": {
+            "fontFamily": "{fontFamily.default}",
+            "fontWeight": "Regular",
+            "fontSize": "{body.b19}",
+            "lineHeight": "{lineHight.l-default}",
+            "paragraphSpacing": "{paragraph.p5}"
+          },
+          "type": "typography"
         }
       }
     }
